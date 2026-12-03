@@ -1,5 +1,7 @@
 # honest-drive-mcp
 
+[![bartosz-kuc/honest-drive-mcp MCP server](https://glama.ai/mcp/servers/bartosz-kuc/honest-drive-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bartosz-kuc/honest-drive-mcp)
+
 Local Google Drive MCP server with **full permission management** — the piece missing from the official connector.
 
 Companion project to [honest-gmail-mcp](https://github.com/bartosz-kuc/honest-gmail-mcp) and [honest-calendar-mcp](https://github.com/bartosz-kuc/honest-calendar-mcp).
