@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """honest-drive-mcp — minimal Google Drive MCP server with full permission management.
 
 Fills a real gap in the official Anthropic Drive connector, which cannot set
