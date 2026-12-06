@@ -1,18 +1,39 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
-  "name": "honest-drive-mcp",
-  "description": "Local MCP server for Google Drive with full permission management — read, write, share files with your Google account.",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bartosz-kuc/honest-drive-mcp",
+  "title": "Google Drive (local)",
+  "description": "Local MCP server for Google Drive: read, write and share files with your own Google account.",
   "repository": {
     "url": "https://github.com/bartosz-kuc/honest-drive-mcp",
     "source": "github"
   },
-  "version": "0.2.0",
+  "websiteUrl": "https://github.com/bartosz-kuc/honest-drive-mcp",
+  "version": "0.2.1",
   "packages": [
     {
-      "registry_name": "pypi",
-      "name": "honest-drive-mcp",
-      "version": "0.2.0",
-      "runtime_hint": "uvx"
+      "registryType": "pypi",
+      "identifier": "honest-drive-mcp",
+      "version": "0.2.1",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DRIVE_CREDENTIALS_PATH",
+          "isRequired": true,
+          "isSecret": false,
+          "format": "filepath",
+          "description": "Absolute path to your Google OAuth client file (credentials.json)."
+        },
+        {
+          "name": "DRIVE_TOKEN_PATH",
+          "isRequired": true,
+          "isSecret": false,
+          "format": "filepath",
+          "description": "Absolute path where the OAuth token (token.json) is stored."
+        }
+      ]
     }
   ]
 }

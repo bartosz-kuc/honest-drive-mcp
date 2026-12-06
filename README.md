@@ -1,5 +1,7 @@
 # honest-drive-mcp
 
+<!-- mcp-name: io.github.bartosz-kuc/honest-drive-mcp -->
+
 [![bartosz-kuc/honest-drive-mcp MCP server](https://glama.ai/mcp/servers/bartosz-kuc/honest-drive-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bartosz-kuc/honest-drive-mcp)
 
 Local Google Drive MCP server with **full permission management** — the piece missing from the official connector.
@@ -89,6 +91,25 @@ Use absolute paths, e.g. in `claude_desktop_config.json`:
 "env": {
   "DRIVE_CREDENTIALS_PATH": "/absolute/path/to/credentials.json",
   "DRIVE_TOKEN_PATH": "/absolute/path/to/token.json"
+}
+```
+
+### Alternative: install from PyPI (`uvx`)
+
+The server is also published on PyPI as `honest-drive-mcp`. Installed as a package, the default `credentials.json` / `token.json` paths resolve inside the package's install location, so set both env vars from the table above to absolute paths:
+
+```json
+{
+  "mcpServers": {
+    "drive-personal": {
+      "command": "uvx",
+      "args": ["honest-drive-mcp"],
+      "env": {
+        "DRIVE_CREDENTIALS_PATH": "/absolute/path/to/credentials.json",
+        "DRIVE_TOKEN_PATH": "/absolute/path/to/token.json"
+      }
+    }
+  }
 }
 ```
 
